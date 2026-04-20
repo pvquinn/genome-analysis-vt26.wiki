@@ -4,3 +4,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-04-08 | Start work on project plan | 1.0
 2026-04-10 | Review data structure and project goals | 1.0
 2026-04-10 | Finish first full draft of project plan | 2.5
+2026-04-20 | Write and submit canu assembly batch script | 2.0
