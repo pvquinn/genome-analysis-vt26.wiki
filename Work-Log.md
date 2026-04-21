@@ -7,3 +7,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-04-20 | Write and submit canu assembly batch script | 2.0
 2026-04-21 | Evaluate assembly with quast | 0.75
 2026-04-21 | Annotate genome with prokka | 0.5
+2026-04-21 | Update wiki to include current progress | 0.5
