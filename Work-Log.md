@@ -12,3 +12,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-04-28 | Add script files to GitHub repo | 0.25
 2026-04-28 | Draft FastQC script | 0.5
 2026-04-28 | Finish and run FastQC script for raw reads | 0.5
+2026-04-28 | Organize files | 0.5
