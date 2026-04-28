@@ -75,5 +75,6 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
   - Used blast to compare the annotated ffn file from prokka to the blast database
     - I used `evalue 1e-5` to reduce the number of low quality results
     - I ran this twice, once with `max_target_seqs 1` and once with `max_target_seqs 5`
+  - ****Next steps here are to use ACT/Artemis to visualize. Use the blast results and also another closely related reference genome to see how the genes compare.
 - RNA processing
   - Used FastQC/0.12.1-Java-17 to evaluate raw RNA reads
