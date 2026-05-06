@@ -78,3 +78,4 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
   - ****Next steps here are to use ACT/Artemis to visualize. Use the blast results and also another closely related reference genome to see how the genes compare.
 - RNA processing
   - Used FastQC/0.12.1-Java-17 to evaluate raw RNA reads
+  - Used Trimmomatic/0.39-Java-17 to trim raw RNA reads
