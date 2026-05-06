@@ -14,3 +14,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-04-28 | Finish and run FastQC script for raw reads | 0.5
 2026-04-28 | Organize files | 0.5
 2026-04-28 | Check in with TA | 0.25
+2026-05-06 | Write and send trimmomatic script | 1.5
