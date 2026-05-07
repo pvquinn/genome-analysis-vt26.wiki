@@ -15,3 +15,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-04-28 | Organize files | 0.5
 2026-04-28 | Check in with TA | 0.25
 2026-05-06 | Write and send trimmomatic script | 1.5
+2026-05-07 | Fix typo in trimmomatic script and resend | 0.25
