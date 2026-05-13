@@ -19,3 +19,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-05-08 | FastQC on trimmed reads, BWA index and alignment | 1.0
 2026-05-08 | Write htseq script | 0.75
 2026-05-12 | Do DESeq2 analysis | 1.0
+2026-05-14 | Organize scripts folder on GitHub | 0.25
