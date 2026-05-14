@@ -79,3 +79,26 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
 - RNA processing
   - Used FastQC/0.12.1-Java-17 to evaluate raw RNA reads
   - Used Trimmomatic/0.39-Java-17 to trim raw RNA reads
+
+# Report
+## Overall Goal
+- Investigate differential gene expression between _Enterococcus faecium_ grown in heat-inactivated human serum vs in BH media.
+## Genome Assembly
+### Procedure
+- Assembled PacBio reads into a full genome using Canu.
+- Evaluated assembled genome with Quast.
+### Results
+- number of contigs: 9
+- total assembly length: 3135564
+- longest contig length: 2763566
+- smallest contig is > 10000 bp
+  - 1 contig spans most of the total length; remaining contigs could be plasmids or repeats
+- N50: 2763566
+- N90: 216000
+- L50: 1
+- L90: 2
+  - Further confirmation that the genome is concentrated in few large contigs
+- GC%: 37.79
+  - percentage lines up with other sources for _Enterococcus faecium_
+- # N's per 100 kbp: 0.00
+  - suggests this is a good quality assembly without ambiguous bases
