@@ -100,5 +100,15 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
   - Further confirmation that the genome is concentrated in few large contigs
 - GC%: 37.79
   - percentage lines up with other sources for _Enterococcus faecium_
-- # N's per 100 kbp: 0.00
+- N's per 100 kbp: 0.00
   - suggests this is a good quality assembly without ambiguous bases
+## Genome Annotation
+### Procedure
+- Annotated the assembled genome using Prokka
+### Results
+- contigs: 9
+- bases: 3135564
+- CDS (protein coding genes): 3118
+- tRNA: 70
+- tmRNA: 1
+  - These results look like what is expected from a successful annotation
