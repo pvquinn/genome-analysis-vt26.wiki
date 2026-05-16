@@ -117,7 +117,9 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
 - Downloaded _Enterococcus faecium_ reference genome from NCBI
 - Made Blast database
 - Blasted the aligned genome against the reference genome blast database
-- Visualized results with Artemis
+- Visualized results with Mauve
+<img width="1276" height="442" alt="image" src="https://github.com/user-attachments/assets/5f29ffa3-b9f9-4bb3-8a85-50ec566cae30" />
+
 ### Results
 ## RNA Preprocessing
 ### Procedure
