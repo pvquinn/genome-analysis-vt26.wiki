@@ -114,13 +114,24 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
   - These results look like what is expected from a successful annotation
 ## Synteny Comparison
 ### Procedure
+- Downloaded _Enterococcus faecium_ reference genome from NCBI
+- Made Blast database
+- Blasted the aligned genome against the reference genome blast database
+- Visualized results with Artemis
 ### Results
 ## RNA Preprocessing
 ### Procedure
+- Checked quality of raw reads using FastQC
+- Trimmed reads with Trimmomatic
+- Rechecked quality of reads with FastQC after trimming
 ### Results
 ## RNA Alignment
 ### Procedure
+- Made BWA index from reference genome
+- Aligned trimmed reads to index with BWA
 ### Results
 ## Differential Expression Analysis
 ### Procedure
+- Generated read counts using HTSeq
+- Analyzed differential expression of genes using DESeq2
 ### Results
