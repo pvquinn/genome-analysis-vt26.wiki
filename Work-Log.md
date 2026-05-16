@@ -21,3 +21,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-05-12 | Do DESeq2 analysis | 1.0
 2026-05-14 | Organize scripts folder on GitHub | 0.25
 2026-05-14 | Begin writing report section of wiki | 1.5
+2026-05-16 | Continue writing report section, try Mauve | 2.0
