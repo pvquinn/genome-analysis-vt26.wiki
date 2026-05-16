@@ -112,3 +112,15 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
 - tRNA: 70
 - tmRNA: 1
   - These results look like what is expected from a successful annotation
+## Synteny Comparison
+### Procedure
+### Results
+## RNA Preprocessing
+### Procedure
+### Results
+## RNA Alignment
+### Procedure
+### Results
+## Differential Expression Analysis
+### Procedure
+### Results
