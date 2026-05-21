@@ -57,7 +57,7 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
     - Analysis
   - Original data stored in UPPMAX
 
-# Methods and outputs (unpolished section, clean up later)
+# Methods and outputs
 - Assembly
   - Used 6 PacBio reads, labeled p0.1-3 and X0.1-3
   - Input the PacBio reads into canu/2.3-GCCcore-13.3.0-Java-17
@@ -120,13 +120,15 @@ The results show that all contigs and bases were successfully annotated. The num
 ### Results
 <img width="1276" height="442" alt="image" src="https://github.com/user-attachments/assets/5f29ffa3-b9f9-4bb3-8a85-50ec566cae30" />
 ### Discussion
-
+The Mauve plot shows 5 distinct blocks in different colors. There are both translocations and inversions. The red and yellow blocks seem to have been inverted together. The purple, green, and blue blocks have translocated very noticeably. This plot shows that most of the two genomes are comprised of the same sections, but synteny is not conserved overall since the order and orientation of the blocks changes. 
 ## RNA Preprocessing
 ### Procedure
 - Checked quality of raw reads using FastQC
 - Trimmed reads with Trimmomatic
 - Rechecked quality of reads with FastQC after trimming
+- Aggregated results with MultiQC
 ### Results
+### Discussion
 ## RNA Alignment
 ### Procedure
 - Made BWA index from reference genome
