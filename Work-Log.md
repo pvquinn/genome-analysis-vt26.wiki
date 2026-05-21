@@ -23,3 +23,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-05-14 | Begin writing report section of wiki | 1.5
 2026-05-16 | Continue writing report section, try Mauve | 2.0
 2026-05-17 | Look through fastqc reports, run multiqc | 1.5
+2026-05-21 | Begin writing discussions of results | 1.0
