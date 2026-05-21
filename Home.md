@@ -75,7 +75,7 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
   - Used blast to compare the annotated ffn file from prokka to the blast database
     - I used `evalue 1e-5` to reduce the number of low quality results
     - I ran this twice, once with `max_target_seqs 1` and once with `max_target_seqs 5`
-  - ****Next steps here are to use ACT/Artemis to visualize. Use the blast results and also another closely related reference genome to see how the genes compare.
+  - There were technical difficulties visualizing the blast results, so I used Mauve version 20150226 build 10 to compare the fasta files instead
 - RNA processing
   - Used FastQC/0.12.1-Java-17 to evaluate raw RNA reads
   - Used Trimmomatic/0.39-Java-17 to trim raw RNA reads
@@ -92,16 +92,14 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
 - total assembly length: 3135564
 - longest contig length: 2763566
 - smallest contig is > 10000 bp
-  - 1 contig spans most of the total length; remaining contigs could be plasmids or repeats
 - N50: 2763566
 - N90: 216000
 - L50: 1
 - L90: 2
-  - Further confirmation that the genome is concentrated in few large contigs
 - GC%: 37.79
-  - percentage lines up with other sources for _Enterococcus faecium_
 - N's per 100 kbp: 0.00
-  - suggests this is a good quality assembly without ambiguous bases
+### Discussion
+I believe this is a good assembly result. The largest contig was large enough to span the entire bacterial genome. I suspect the other contigs could be plasmids. The L50 and N50 values support the idea that most of the genome is found in a single contig. The N's per 100 kbp of 0.00 also suggest that the assembly is good quality without ambiguous bases.
 ## Genome Annotation
 ### Procedure
 - Annotated the assembled genome using Prokka
@@ -111,16 +109,18 @@ Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differenti
 - CDS (protein coding genes): 3118
 - tRNA: 70
 - tmRNA: 1
-  - These results look like what is expected from a successful annotation
+### Discussion
+The results show that all contigs and bases were successfully annotated. The number of tRNA and tmRNA seem reasonable as well. I investigated the tsv file and found that 1746 CDS were annotated with a specific protein and 1372 were listed as "hypothetical protein".
 ## Synteny Comparison
 ### Procedure
 - Downloaded _Enterococcus faecium_ reference genome from NCBI
 - Made Blast database
 - Blasted the aligned genome against the reference genome blast database
 - Visualized results with Mauve
-<img width="1276" height="442" alt="image" src="https://github.com/user-attachments/assets/5f29ffa3-b9f9-4bb3-8a85-50ec566cae30" />
-
 ### Results
+<img width="1276" height="442" alt="image" src="https://github.com/user-attachments/assets/5f29ffa3-b9f9-4bb3-8a85-50ec566cae30" />
+### Discussion
+
 ## RNA Preprocessing
 ### Procedure
 - Checked quality of raw reads using FastQC
