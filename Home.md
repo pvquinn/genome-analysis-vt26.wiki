@@ -118,7 +118,10 @@ The results show that all contigs and bases were successfully annotated. The num
 - Blasted the aligned genome against the reference genome blast database
 - Visualized results with Mauve
 ### Results
+_Mauve plot:_
+
 <img width="1276" height="442" alt="image" src="https://github.com/user-attachments/assets/5f29ffa3-b9f9-4bb3-8a85-50ec566cae30" />
+
 ### Discussion
 The Mauve plot shows 5 distinct blocks in different colors. There are both translocations and inversions. The red and yellow blocks seem to have been inverted together. The purple, green, and blue blocks have translocated very noticeably. This plot shows that most of the two genomes are comprised of the same sections, but synteny is not conserved overall since the order and orientation of the blocks changes. 
 ## RNA Preprocessing
@@ -128,7 +131,32 @@ The Mauve plot shows 5 distinct blocks in different colors. There are both trans
 - Rechecked quality of reads with FastQC after trimming
 - Aggregated results with MultiQC
 ### Results
+_Raw mean quality scores:_
+
+<img width="614" height="499" alt="image" src="https://github.com/user-attachments/assets/d5ca1777-f30f-4661-92d8-9ff5e73d4c4c" />
+
+_Trimmed mean quality scores:_
+
+<img width="613" height="495" alt="image" src="https://github.com/user-attachments/assets/77c1194a-f773-439c-b5e5-9a317e6554fe" />
+
+_Raw overrepresented sequences:_
+
+<img width="611" height="438" alt="image" src="https://github.com/user-attachments/assets/0463eeec-cdc8-48c0-a700-17d74727c359" />
+
+_Trimmed overrepresented sequences:_
+
+<img width="613" height="434" alt="image" src="https://github.com/user-attachments/assets/169727fc-8fff-4b6c-baf6-62397603ea46" />
+
+_Raw adapter content:_
+
+<img width="615" height="493" alt="image" src="https://github.com/user-attachments/assets/beb7ce46-9f46-4e6f-b701-c7412384e7f0" />
+
+_Trimmed adapter content:_
+
+<img width="613" height="495" alt="image" src="https://github.com/user-attachments/assets/8993d353-b7f4-4e50-98fe-f38beab63db1" />
+
 ### Discussion
+Both the raw and trimmed reads had mean quality scores above 30 (in the green zone) but the trimmed reads were slightly better. The serum samples had a lot more overrepresented sequences than the BH media samples in both raw and trimmed reads. The adapter content was greatly reduced in the trimmed reads, indicating that the trimming process was effective.
 ## RNA Alignment
 ### Procedure
 - Made BWA index from reference genome
