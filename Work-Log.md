@@ -25,3 +25,4 @@ Date       | Activity | Duration (hours, estimated)
 2026-05-17 | Look through fastqc reports, run multiqc | 1.5
 2026-05-21 | Begin writing discussions of results | 1.0
 2026-05-21 | Continue writing discussions of results | 0.75
+2026-05-22 | Write more discussion and reflection | 1.5
