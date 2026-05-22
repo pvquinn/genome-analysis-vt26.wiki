@@ -161,9 +161,31 @@ Both the raw and trimmed reads had mean quality scores above 30 (in the green zo
 ### Procedure
 - Made BWA index from reference genome
 - Aligned trimmed reads to index with BWA
+- Evaluated trimming quality with samtools flagstat
 ### Results
+All 6 alignments produced similar statistics. Here is one example:
+===== ERR1797969.sorted_flagstat.txt =====
+26444685 + 0 in total (QC-passed reads + QC-failed reads)
+26412206 + 0 primary
+0 + 0 secondary
+32479 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+24894543 + 0 mapped (94.14% : N/A)
+24862064 + 0 primary mapped (94.13% : N/A)
+26412206 + 0 paired in sequencing
+13206103 + 0 read1
+13206103 + 0 read2
+24285896 + 0 properly paired (91.95% : N/A)
+24849670 + 0 with itself and mate mapped
+12394 + 0 singletons (0.05% : N/A)
+1474 + 0 with mate mapped to a different chr
+279 + 0 with mate mapped to a different chr (mapQ>=5)
+### Discussion
+The trimming worked very well. There were no QC-failed reads, and more than 90% were mapped properly.
 ## Differential Expression Analysis
 ### Procedure
 - Generated read counts using HTSeq
 - Analyzed differential expression of genes using DESeq2
 ### Results
+### Discussion
