@@ -38,23 +38,13 @@ RNA alignment | BWA | Trimmed RNA-seq | 1.0h | 1 | Aligned RNA | 2026-05-11
 Read Counts | Htseq | Aligned RNA | 7.0h | 1 | Read Counts Matrix | 2026-05-13
 Differential Expression | Deseq2 | Read Counts Matrix | 0.25h | N/A | Differential Expression Report | 2026-05-19
 
-### Additional steps (to plan and execute if time allows)
-- Genome assembly with Illumina and Nanopore reads.
-- Assembly evaluation (extra methods).
-- Annotation refinement
-- Plasmid identification.
-- SNP calling.
-- Evaluate antibiotic resistance potential.
-- Identify essential genes for growth in human serum based on the Tn-Seq data analysis.
 
 ## Data management plan
 - Update [[Work Log]] after completing tasks and after finishing work for the day
 - GitHub organization:
-  - README file in each folder
   - Folders for:
-    - Code
+    - Scripts
     - Results
-    - Analysis
   - Original data stored in UPPMAX
 
 # Methods and outputs
