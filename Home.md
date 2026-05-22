@@ -190,3 +190,25 @@ The trimming worked very well. There were no QC-failed reads, and more than 90% 
 - Analyzed differential expression of genes using DESeq2
 ### Results
 ### Discussion
+# Reflections
+I learned a lot during the course of this project. I thought it would be worth it to reflect on the process! 
+## Reality Check
+
+At first, I thought this project would be easy and systematic. Especially since we had permission to use any AI we wanted, I thought it would be pretty simple. I soon realized that I understood nothing related to this project other than how to read English! 
+
+Part of my struggle was how my brain processes multi-step problems. I need to be able to understand each piece of a problem before I can form the whole picture in my mind. This usually leads me to needing more time at the beginning of a project than others. (Though, by the end of projects, I am usually the one answering my colleagues' questions!) To accommodate this, I decided to do all of the analyses at the beginning (since I know how to run scripts) and do the interpretation at the end. This allowed me enough time to understand the project as a whole without getting behind.
+
+## Responsibility
+The deeper I got in the project, the more I questioned. I wondered how to ensure each step in the pipeline worked and how well it worked. Before this project, I had never needed to worry about the quality of my results. Most of my relevant education so far has been running scripts provided by teachers. In those cases, I knew everything would work out, save technical errors, so there was no pressure to understand anything to be "successful" in the course. This project was much different since I was only given some goals and a list of suggested tools to use.
+
+Being in charge of my results being interpretable and clean was important for my development as a student and future bioinformatitian. I realized that I need to be responsible for what I produce and that my work can actually mean something more than just a pass or fail. I am excited now for the opportunity to get to do more bioinformatics in the future in different scenarios!
+
+## Improvements for the future
+Now that I understand how to do bioinformatics pipelines like this, I know some things to do differently next time.
+
+First, I will document any necessary quality checks at each step before proceeding. I believe I got lucky this time that everything worked out on the first try. In a different situation with unverified data, for example, I should not count on everything being so clean!
+
+Second, I will keep my own thinking style in mind when planning a project and communicate that to my supervisors if I need to. In this project, I found a way around my struggles by doing all of the analyses before reviewing them since I didn't understand what I was doing. Looking back, I think having a few more conversations with my TA or classmates about the big picture of the project would have helped me speed up the initial learning phase and be more comfortable with the project early on. I know this will come up again next time, so I am glad I was able to learn through this struggle now.
+
+# AI Disclaimer
+Microsoft Copilot and the UPPMAX Docs AI were used in writing scripts, navigating UPPMAX, and interpreting results. All AI generated content was manually reviewed and approved before use. No AI was used in the writing of this wiki.
