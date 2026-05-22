@@ -179,7 +179,15 @@ The trimming worked very well. There were no QC-failed reads, and more than 90% 
 - Generated read counts using HTSeq
 - Analyzed differential expression of genes using DESeq2
 ### Results
+- 2907 genes analyzed by DESeq2
+- 1929 genes with a significant padj (<0.05)
+  - 977 with log2FoldChange above 0
+  - 952 with log2FoldChange below 0
 ### Discussion
+DESeq2 used the counts from HTSeq to evaluate differently expressed genes between serum and BH media. There were a lot of genes with significant differences (1929). Those genes were split almost in half between ones expressed more in serum vs BH media (977 vs 952). The range of log2FoldChange values was from 9.410399 to -5.960027.
+
+Without further analyses, I don't know what these genes specifically do for the bacteria. What I can see is that changing the media significantly changes which genes are expressed. Because the main interest of this project is in exploring how the bacteria can thrive in serum, I think next steps would be to investigate the biological relevance of the genes with the highest log2FoldChange.
+
 # Reflections
 I learned a lot during the course of this project. I thought it would be worth it to reflect on the process! 
 ## Reality Check
