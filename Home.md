@@ -183,10 +183,19 @@ The trimming worked very well. There were no QC-failed reads, and more than 90% 
 - 1929 genes with a significant padj (<0.05)
   - 977 with log2FoldChange above 0
   - 952 with log2FoldChange below 0
-### Discussion
-DESeq2 used the counts from HTSeq to evaluate differently expressed genes between serum and BH media. There were a lot of genes with significant differences (1929). Those genes were split almost in half between ones expressed more in serum vs BH media (977 vs 952). The range of log2FoldChange values was from 9.410399 to -5.960027.
 
-Without further analyses, I don't know what these genes specifically do for the bacteria. What I can see is that changing the media significantly changes which genes are expressed. Because the main interest of this project is in exploring how the bacteria can thrive in serum, I think next steps would be to investigate the biological relevance of the genes with the highest log2FoldChange.
+_Volcano Plot_
+
+<img width="851" height="680" alt="image" src="https://github.com/user-attachments/assets/078f728e-bc90-4388-b6dc-b2e3c7cd43c8" />
+
+The volcano plot shows the differential expression between BH media and serum. Genes highly expressed in serum have a positive log2FoldChange. The red dots represent genes with a log2FoldChange > 2 and a padj < 0.001 as mentioned in the original paper. The blue dots represent genes that had less than a 0.5 difference on the log2FoldChange between BH media and serum.
+
+
+### Discussion
+DESeq2 used the counts from HTSeq to evaluate differently expressed genes between serum and BH media. There were a lot of genes with significant (padj < 0.05) differences (1929). Those genes were split almost in half between ones expressed more in serum vs BH media (977 vs 952). The range of log2FoldChange values was from 9.410399 to -5.960027.
+
+When filtering further to padj < 0.001 and log2FoldChange > 2, 228 genes are left (pictured in red in the volcano plot). Many of my very strongest upregulated genes (log2FoldChange > 7) were in the optrA gene cluster. This cluster codes for antibiotic resistance. I suspect upregulation of this gene helps the bacterium survive in patients that have been treated with antibiotics. There were also highly upregulated genes that coded for galactokinase. This aligns with the paper which found many upregulated genes involved in carbohydrate metabolism. The paper also mentioned pur genes being very highly upregulated. I found those as well with very high upregulation. One example was purL with a log2FoldChange of 8.98. 
+
 
 # Reflections
 I learned a lot during the course of this project. I thought it would be worth it to reflect on the process! 
